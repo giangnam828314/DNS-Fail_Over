@@ -51,9 +51,5 @@
     {
         "name":"zabbix.review360.id.vn",
         "type":"A"
-    },
-    {
-        "name":"migrate.review360.id.vn",
-        "type":"A"
-    }  
+    }
 ]
