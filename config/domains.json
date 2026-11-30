@@ -55,5 +55,13 @@
     {
         "name":"webhook.review360.id.vn",
         "type":"A"
+    },
+    {
+        "name":"cpanel.review360.id.vn",
+        "type":"A"
+    },
+    {
+        "name":"oidscan.review360.id.vn",
+        "type":"A"
     }    
 ]
